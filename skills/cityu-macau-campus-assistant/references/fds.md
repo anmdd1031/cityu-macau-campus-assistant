@@ -1,54 +1,11 @@
 # 澳门城市大学数据科学学院（FDS）学生关切知识库
 
-> 信息更新时间：2026-10-22（北京时间；补充 2027/2028 本地及非内地生简章所列 FDS 课程学费，不代表全文重新核验）。
+> 信息更新时间：2026-11-06（北京时间；更新招生来源索引、适用报名期及第 4 节学院行政团队与课程负责人）。
 > 最近审计时间：2026-10-22（定向核对 ADO 本地及非内地生简章中 FDS 的 BITS、BAI、BCS、MDS、MCS、MAI、PhD DS/CS 学费；全文件最近深度审计仍为 2026-08-01，师资资料使用独立导师文件中的审计时间）。
-> 面向：用于封装“澳门城市大学数据科学学院新生/在读生答疑 AI Agent / Skills”的公开资料知识库。  
+> 适用范围：本学院公开课程及学生事务。
 > 聚焦：本、硕、博学生最关心的 **入学、升学、转专业、课程结构、学分、论文/发表、毕业条件、师资导师、表格与办事入口**。  
 > 资料来源：澳门城市大学官网、数据科学学院官网、招生事务处、学生专区、官方新闻与公告等公开页面。  
 > 重要提示：招生日期、学费、奖学金、注册安排、毕业论文时间表、表格版本、课程是否开设等属于高变动信息，Agent 回答时必须提示“以当年招生事务处、教务/学院通知、学生手册及学生本人入学年培养方案为准”。
-
----
-
-## 0. 面向 Agent 的使用说明
-
-### 0.1 本知识库的回答边界
-
-本知识库适合回答：
-
-- “澳门城市大学数据科学学院有哪些本科/硕士/博士课程？”
-- “计算机科学学士有哪些方向？需要修多少学分？”
-- “智能科技与服务学士读什么？毕业要多少学分？”
-- “数据科学硕士/计算机科学硕士需要发论文吗？”
-- “数据科学博士/计算机科学博士的资格考试、论文发表、毕业条件是什么？”
-- “我能不能从其他学院转入数据科学学院？大概需要哪些材料和考核？”
-- “学院有哪些导师、项目、科研方向？”
-- “毕业设计、实习、论文开题、答辩相关表格在哪里找？”
-- “人工智能硕士/人工智能学士是否已招生？”（必须严谨回答，见下文）
-
-学费、缴费与报名日期、退款规则、已公开的招生及奖学金安排、课程表、任课教师、教室和考试安排，有对应学年及学生类别的明确公开资料时直接回答，并注明来源和适用范围；沿用本地资料时说明资料日期。仅对资料缺失、冲突或未公开的部分说明无法确认，并提供相应官方入口，不以“高变动”为由将整个问题转交部门。
-
-可以按适用课程和入学年份的公开条件，对用户提供的信息作初步对照，列出“已满足／尚缺／无法确认”及依据；缺少材料或规则冲突时标为“无法确认”，不直接判为不符合。以下限制针对正式认定或结果保证，不妨碍辅助检查。
-
-以下个案结果不能代替学校确认：
-
-- 个人是否符合录取、毕业、论文发表替代、延期、缓考、转专业豁免条件；
-- 未公开的导师招生名额、名额是否已满及接收意愿；
-
-这些事项应引导学生查看当年官方公告、学生系统、招生事务处或联系学院秘书。
-
-### 0.2 信息可靠性等级
-
-| 等级 | 来源类型 | Agent 使用方式 |
-|---|---|---|
-| A | 学院官方课程页面、招生事务处、教务处、学生手册、官方表格 | 可作为主要答案来源，但对日期/费用仍需提示年度变动 |
-| B | 学院官方新闻、活动公告、学生专区、师资页面 | 可用于补充学院资源、科研机会、导师方向、过往安排 |
-| C | 第三方转载、论坛、非官方社媒 | 仅用于发现线索，不应作为最终依据 |
-
-### 0.3 回答高变动问题时的推荐措辞
-
-- “根据本文件页首所列最近核验日期的学院中文官网公开资料，……；但该事项可能随入学年份或当年通知调整，最终以学校/学院正式通知为准。”
-- “该课程页面列出的学分结构为……；如果你是不同入学年份学生，应以本人学生手册、课程计划或学院通知为准。”
-- “这属于个案审批事项，建议同时联系学院办公室/项目秘书确认。”
 
 ---
 
@@ -155,7 +112,7 @@
 | 计算机科学博士 | 105,000 | 同上 |
 | 人工智能硕士 | 125,000 | 简章已列；不能据此推断人工智能学士/博士招生 |
 
-以上只适用于 2027/2028 内地生简章。其他学生类别须查对应简章；课程学分、培养方案和毕业要求仍以 FDS 学院页为准。报名材料、当前系统状态和后续轮次请查[2027/2028 内地硕博简章](https://ado.cityu.edu.mo/list-26/257)及[新生知识库的当届招生说明](freshman.md)。
+以上只适用于 2027/2028 内地生简章。其他学生类别须查对应简章；课程学分、培养方案和毕业要求仍以 FDS 学院页为准。报名材料、当前系统状态和后续轮次请查[2027/2028 内地硕博简章](https://ado.cityu.edu.mo/list-26/257)及[当届招生说明](admissions.md)。
 
 #### 2026/2027 年度招生窗口（历史，仅回答该届）
 
@@ -203,25 +160,31 @@ FDS 硕博公开课程页中反复出现以下入学逻辑：
 
 ### 4.1 学院领导与课程负责人
 
-| 职务/分工 | 姓名 | 办公室 | 电话 | 邮箱 |
+2026-11-06 核对[学院中文行政团队名单](https://fds.cityu.edu.mo/admins)，以下姓名、分工、办公室及公开联系方式沿用该页。
+
+| 职务或分工 | 姓名 | 办公室 | 电话 | 公开工作邮箱 |
 |---|---|---|---|---|
-| Faculty Head | Prof. Tianqing Zhu | Room T213B | 8590 2275 | tqzhu@cityu.edu.mo |
-| Vice Dean, Teaching and Learning | Associate Prof. Wenjian Liu | Room T218 | 8590 2751 | andylau@cityu.edu.mo |
-| Doctor Programme Coordinator | Associate Prof. Zuobin Ying | Room S502A | 8590 2971 | zbying@cityu.edu.mo |
-| Master Programme Coordinator | Associate Prof. Weng Tak Kuok | Room T218 | 8590 2972 | wtkuok@cityu.edu.mo |
-| BCS Programme Coordinator | Associate Prof. Chia-Wei Chu | Room T219A | 8590 2755 | cwchu@cityu.edu.mo |
-| BITS Programme Coordinator | Assistant Prof. Hoi Io Kong | Room T219B | 8590 2974 | hikong@cityu.edu.mo |
+| 學院負責人 | 朱天清 | 蔡繼有樓五樓N512 | 8590 2275 | tqzhu@cityu.edu.mo |
+| 副院長（科研） | 劉文堅 | 蔡繼有樓五樓N505 | 8590 2751 | andylau@cityu.edu.mo |
+| 副院長（教學與學習） | 朱家偉 | 蔡繼有樓五樓N504 | 8590 2755 | cwchu@cityu.edu.mo |
+| 博士學位課程主任 | 應作斌 | 蔡繼有樓五樓N506 | 8590 2971 | zbying@cityu.edu.mo |
+| 碩士學位課程主任 | 吳庚申 | 蔡繼有樓五樓N502 | 8590 2289 | gswu@cityu.edu.mo |
+| 智能科技與服務學士學位課程主任 | 江愷瑤 | 蔡繼有樓五樓N503 | 8590 2974 | hikong@cityu.edu.mo |
+| 計算機科學學士、人工智能學士學位課程主任 | 張樂峰 | 蔡繼有樓五樓N507 | 8590 2269 | lfzhang@cityu.edu.mo |
+| 合辦課程與國際化課程主任 | 劉馳 | 蔡繼有樓五樓N507 | 8590 2722 | chiliu@cityu.edu.mo |
 
 ### 4.2 学院行政与项目秘书
 
-| 分工 | 姓名 | 办公室 | 电话 | 邮箱 |
+同一官方名单将本科、硕士、博士及人事总务分别列出，办公室均在蔡继有楼五楼。
+
+| 职务或分工 | 姓名 | 办公室 | 电话 | 公开工作邮箱 |
 |---|---|---|---|---|
-| BITS 课程 | Lucas Lo | Room T213 | 8590 2581 | lucaslo@cityu.edu.mo |
-| BCS 课程 | Aaron Nip | Room T213 | 8590 2376 | aaronnip@cityu.edu.mo |
-| Master Programmes | Katrina Wan | Room T213 | 8590 2538 | katrinawan@cityu.edu.mo |
-| PhD Programmes | Suki Ng | Room T213 | 8590 2489 | suking@cityu.edu.mo |
-| Quality Assurance | Rainie Tang | Room T213 | 8590 2927 | rainietang@cityu.edu.mo |
-| Teaching and Learning | Abbie Wan | Room T213 | 8590 2843 | abbiewan@cityu.edu.mo |
+| 行政人員（智能科技與服務學士課程事務） | 盧善恆 Lucas | 蔡繼有樓五樓N513 | 8590 2581 | lucaslo@cityu.edu.mo |
+| 行政人員（計算機科學學士、人工智能學士、合辦課程事務） | 聶子聰 Aaron | 蔡繼有樓五樓N513 | 8590 2376 | aaronnip@cityu.edu.mo |
+| 行政人員（碩士課程事務） | 鍾嘉嵐 Bowina | 蔡繼有樓五樓N513 | 8590 2288 | Bowinachong@cityu.edu.mo |
+| 行政人員（博士課程事務） | 吳咏恩 Suki | 蔡繼有樓五樓N513 | 8590 2489 | suking@cityu.edu.mo |
+| 行政人員（人事與總務事務） | 溫碧霞 Katrina | 蔡繼有樓五樓N513 | 8590 2538 | katrinawan@cityu.edu.mo |
+| 行政人員（學院行政事務） | 溫嘉倩 Abbie | 蔡繼有樓五樓N513 | 8590 2843 | abbiewan@cityu.edu.mo |
 
 ### 4.3 学院事务邮箱
 
@@ -237,7 +200,7 @@ FDS 硕博公开课程页中反复出现以下入学逻辑：
 
 | 问题类型 | 推荐联系对象 |
 |---|---|
-| 本科课程、选课、毕业设计、转专业 | fdsba@cityu.edu.mo；对应 BCS/BITS 项目秘书 |
+| 本科课程、选课、毕业设计、转专业 | fdsba@cityu.edu.mo；按第 4.2 节联系对应学士课程行政人员 |
 | 硕士开题、导师、论文、发表、答辩 | fdsga@cityu.edu.mo；Master Programmes 秘书；硕士课程负责人 |
 | 博士资格考试、导师、开题、中期、答辩 | fdsga@cityu.edu.mo；PhD Programmes 秘书；博士课程负责人 |
 | 科研活动、学院讲座、学生竞赛 | fdsinfo@cityu.edu.mo |
@@ -626,6 +589,8 @@ BCS 公开课程结构及学院 2026-04-29 说明会列明 Final Year Project �
 
 ### 9.2 MDS 学分结构
 
+课程与毕业要求见[数据科学硕士课程页](https://fds.cityu.edu.mo/MastersProgramme)，适用版本以本人入学年度培养方案为准。
+
 | 类别 | 要求 | 学分 |
 |---|---|---:|
 | 基础必修 | 2 门 | 6 |
@@ -747,6 +712,8 @@ BCS 公开课程结构及学院 2026-04-29 说明会列明 Final Year Project �
 计算机科学硕士面向澳门及数字经济发展需求，强调将计算机科学知识应用于大数据环境下的复杂科学问题，培养创新型计算机科学人才。公开页面展示的重点方向包括人工智能与信息安全，例如深度学习、联邦学习、大数据分析、数据挖掘、后量子密码、区块链、公钥密码、数据隐私等。
 
 ### 10.2 MCS 学分结构
+
+课程与毕业要求见[计算机科学硕士课程页](https://fds.cityu.edu.mo/page-136)，适用版本以本人入学年度培养方案为准。
 
 | 类别 | 要求 | 学分 |
 |---|---|---:|
@@ -1166,7 +1133,7 @@ FDS 研究生学生专区公开显示/提供与研究生学习密切相关的资
 
 ---
 
-## 15. 论文发表要求：Agent 必须重点掌握
+## 15. 论文发表要求
 
 ### 15.1 硕士发表要求
 
@@ -1268,7 +1235,7 @@ FDS 研究生学生专区公开显示/提供与研究生学习密切相关的资
 
 数据科学学院官网“Academic Staff”页面共显示多页教师列表。公开资料中可见教授、副教授、助理教授、研究型助理教授、讲师等。下列为按官网页面整理的教师名单摘要。
 
-> 需要查询当前教师、导师资格、官方邮箱、个人主页或导师推荐时，必须读取 `mentors/fds_mentors.md` 和 `mentors/fds_rules.md`；外部论文检索索引当前暂时停用，不得读取。查询官网已公开的科研经历、研究项目或论文成果时，按需读取 `mentors/fds_official_evidence.md`。本节只保留学院概况，不用于当前导师推荐。
+> 需要查询当前教师、导师资格、官方邮箱、个人主页或导师推荐时，必须读取 `faculty/fds_mentors.md`。查询官网已公开的科研经历、研究项目或论文成果时，按需读取 `faculty/fds_official_evidence.md`。本节只保留学院概况，不用于当前导师推荐。
 
 ### 17.1 学院部分教授与核心负责人
 
@@ -1562,7 +1529,7 @@ FDS 本科学生专区和研究生学生专区均出现“收费表/Fee Schedule
 | MDS、MCS、MAI | 42,000 | 125,000 |
 | PhD DS、PhD CS | 50,000 | 105,000 |
 
-以上金额已按 2027/2028 招生简章定向核验（2026-10-22）；是否可报该课程及系统当前状态仍按相应类别招生页和报名系统确认。完整院校课程费用表见 [`freshman.md` 第 7.8 节](freshman.md)。
+以上金额已按 2027/2028 招生简章定向核验（2026-10-22）；是否可报该课程及系统当前状态仍按相应类别招生页和报名系统确认。完整院校课程费用表见 [本地及非内地生招生简章](admissions.md)。
 
 Agent 回答费用问题时应：
 
@@ -1671,7 +1638,7 @@ Agent 应避免在 FDS 知识库中替代学校总新生指南，而应把 FDS �
 
 ---
 
-# 第十一部分：常见问答库（可直接用于 Agent）
+# 第十一部分：常见问答库
 
 ---
 
@@ -1807,100 +1774,6 @@ PhD CS 页面提到与医学、药学、创新工程、金融等交叉；PhD DS 
 
 ---
 
-# 第十二部分：Skill / RAG 封装建议
-
----
-
-## 29. 推荐知识库字段
-
-为将本资料封装为 Skills 或 RAG Agent，建议每条知识记录包含：
-
-| 字段 | 说明 |
-|---|---|
-| id | 唯一编号 |
-| source_title | 来源标题 |
-| source_url | 来源 URL |
-| source_type | programme_page / admissions / handbook / notice / student_zone / news / staff_profile |
-| authority_level | A / B / C |
-| last_verified | 采集或核验日期 |
-| effective_year | 适用学年或公告年份 |
-| programme | BITS / BCS / AI_BA / MDS / MCS / AI_MS / PhD_DS / PhD_CS 等 |
-| level | undergraduate / master / doctoral / general |
-| topic | admissions / credits / courses / graduation / publication / thesis / transfer / contact / fees / scholarship |
-| requirement_type | credit / course / paper / exam / form / deadline / eligibility |
-| requirement_value | 具体要求，如 37 credits、at least 1 paper |
-| risk_level | low / medium / high，高变动或影响毕业的问题标 high |
-| answer_guardrail | 回答时必须附加的限制说明 |
-| zh_answer_template | 中文回答模板 |
-| en_terms | 英文课程/项目关键词，便于检索 |
-
-## 30. 推荐 Intent 设计
-
-| Intent | 触发问题示例 | 核心检索字段 |
-|---|---|---|
-| fds_program_overview | “FDS 有什么专业？” | level, programme |
-| fds_undergrad_bcs_structure | “计算机科学学士多少学分？” | programme=BCS, topic=credits/courses |
-| fds_undergrad_bits_structure | “智能科技与服务读什么？” | programme=BITS |
-| fds_undergrad_major_choice | “BCS 选哪个方向？” | BCS, major, course |
-| fds_transfer_programme | “怎么转到数据科学学院？” | topic=transfer |
-| fds_fyp_internship | “毕业设计/实习怎么做？” | topic=FYP/internship |
-| fds_master_mds_structure | “数据科学硕士课程？” | programme=MDS |
-| fds_master_mcs_structure | “计算机科学硕士方向？” | programme=MCS |
-| fds_master_publication | “硕士必须发论文吗？” | level=master, topic=publication |
-| fds_phd_ds_structure | “数据科学博士毕业条件？” | programme=PhD_DS |
-| fds_phd_cs_structure | “计算机科学博士资格考试？” | programme=PhD_CS |
-| fds_phd_publication | “博士 SCI 要求？” | level=doctoral, topic=publication |
-| fds_supervisor_matching | “我想做隐私计算找谁？” | topic=staff/research |
-| fds_student_forms | “开题表在哪里？” | topic=forms/student_zone |
-| fds_admissions_deadline | “今年什么时候报名？” | topic=admissions; risk=high |
-| fds_fees_scholarship | “学费/奖学金多少？” | topic=fees/scholarship; risk=high |
-| fds_ai_program_status | “人工智能学士/硕士能不能报？” | programme=AI_BA_OR_MS, risk=admission_status |
-
-## 31. 回答策略：按风险分层
-
-### 31.1 低风险问题
-
-例如：“BCS 有哪些方向？”“MDS 总学分是多少？”
-
-回答：直接给出公开页面结构 + 说明适用截至日期。
-
-### 31.2 中风险问题
-
-例如：“我该选 MDS 还是 MCS？”“读 BITS 以后能不能读 MDS？”
-
-回答：给出路径比较 + 强调取决于个人背景、成绩、导师和招生结果。
-
-### 31.3 高风险问题
-
-例如：“今年报名截止了吗？”“我这个论文能不能毕业？”“我能不能转专业成功？”“学费是多少？”
-
-回答：
-
-1. 给出已知公开规则；
-2. 明确这不是最终审批；
-3. 指向官方部门；
-4. 建议学生带材料咨询。
-
-## 32. 推荐答复模板
-
-### 32.1 硕士发表要求模板
-
-> 根据数据科学学院公开课程页，数据科学硕士/计算机科学硕士通常要求至少 1 篇/项学校认可的学术成果，类型可包括认可期刊论文、会议论文、专利或软件著作权等；成果还需满足作者排序、澳门城市大学第一作者单位、与学位论文相关等条件。该要求会直接影响毕业，投稿前应向导师和学院确认该期刊/会议/成果是否可计入毕业要求。
-
-### 32.2 博士资格考试模板
-
-> 根据学院公开课程页，数据科学博士和计算机科学博士均要求学生在第二学年第一学期结束前参加课程资格考试。一般流程是完成规定课程后参加资格考试，资格考试通过后进行论文开题，再进入博士论文研究和答辩阶段。具体时间表以研究生学生专区和学院通知为准。
-
-### 32.3 转专业模板
-
-> 学院 2026 年 6 月转读通知列出的建议最低 GPA 为 BITS 3.0、BCS 3.5；申请人还须遵守本科学生手册规定，提交申请表、成绩单和报读计划，并参加相应笔试和面试。达到建议最低 GPA 不代表一定获批。2026 年该轮申请已截止，后续年度是否开放、截止日期和考核要求必须以最新学院公告为准。
-
-### 32.4 人工智能硕士模板
-
-> 数据科学学院已公开人工智能硕士完整课程规划：总计 37 学分，包括专业必修 12、专业选修 9、学术专题 1 和论文 15 学分，并列有论文发表及至少 10 次学术活动要求。2026/2027 招生目录未列出该课属于历史信息；招生事务处 2027/2028 内地硕博及本地/非内地生简章均已列人工智能硕士，后者列本地 MOP 42,000、其他非内地类别 HKD 125,000/学年。当前届次与具体生源类别仍以对应招生系统为准。
-
----
-
 # 第十三部分：公开来源清单
 
 以下优先列出学院中文入口；个别中文页暂时无法访问时，可在同一路径加入 `/en/` 读取学院官方英文版补充。部分页面可能因语言、路径或年度更新而变化；若链接失效，应从 `https://fds.cityu.edu.mo/` 或 `https://ado.cityu.edu.mo/` 站内搜索对应中文标题。
@@ -1982,12 +1855,12 @@ PhD CS 页面提到与医学、药学、创新工程、金融等交叉；PhD DS 
 |---|---|
 | 招生事务处首页 | https://ado.cityu.edu.mo/ |
 | 2027/2028 内地硕博招生页（人工智能硕士已列） | https://ado.cityu.edu.mo/list-26/257 |
+| 2027/2028 本地及非内地生中文招生入口 | [招生事务处](https://ado.cityu.edu.mo/list-6/260)，2026-11-06 核验。硕博报名 2026-09-01 至 2027-04-30，本科报名 2027-01-01 至 2027-07-31。 |
 | 2027/2028 本地及非内地生招生页 | https://ado.cityu.edu.mo/en/list-6/12 | 2026-10-22 | 实时正文及附件列出 FDS 本硕博课程、报名期和按身份收费；不适用于内地生 |
 | 2027 学年本地招生简章 PDF | https://ado.cityu.edu.mo/en/uploads/userfiles/2027%E5%AD%B8%E5%B9%B4%E6%9C%AC%E5%9C%B0%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0-%E5%96%AE%E9%A0%81.pdf | 2026-10-22 | 扫描附件经 OCR 并抽查收费表页；项目当前状态仍查报名系统 |
 | 2027/2028 内地硕博招生简章 PDF | https://ado.cityu.edu.mo/uploads/userfiles/%E6%BE%B3%E9%97%A8%E5%9F%8E%E5%B8%82%E5%A4%A7%E5%AD%A62027%E5%B9%B4%E7%A0%94%E7%A9%B6%E7%94%9F%EF%BC%88%E5%86%85%E5%9C%B0%E7%94%9F%EF%BC%89%E6%8B%9B%E7%94%9F%E7%AE%80%E7%AB%A0%20%283%29.pdf |
 | 2026/2027 内地硕博简章 PDF（历史；原招生页已失效） | https://ado.cityu.edu.mo/uploads/userfiles/2026%E5%B9%B4%E5%85%A7%E5%9C%B0%E7%A0%94%E7%A9%B6%E7%94%9F%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0.pdf |
 | 2026/2027 内地本科招生简章 PDF（历史；原招生页已失效） | https://ado.cityu.edu.mo/uploads/userfiles/2026%E5%B9%B4%E5%85%A7%E5%9C%B0%E6%9C%AC%E7%A7%91%E6%8B%9B%E7%94%9F%E7%B0%A1%E7%AB%A0%284%29.pdf |
-| 本地及国际生招生（2026/2027 历史） | https://ado.cityu.edu.mo/list-6/260 |
 | 奖学金/入学奖学金页面线索 | https://ado.cityu.edu.mo/list-53/49 |
 | 奖学金计划页面线索 | https://ado.cityu.edu.mo/list-53 |
 
@@ -2010,20 +1883,6 @@ PhD CS 页面提到与医学、药学、创新工程、金融等交叉；PhD DS 
 | Q1 期刊目录、顶级会议目录 | 评价目录可能更新 |
 | 教师名单、邮箱、职称、导师资格 | 人事变动 |
 | 人工智能学士/硕士是否正式招生 | 学士已由校方公告列为 2026/2027 新增课程；硕士已列 2027/2028 内地硕博简章。当前报名窗口、具体生源类别及后续届次仍须核验对应 ADO 公告和报名系统 |
-
-## 37. 建议的自动化更新频率
-
-| 模块 | 建议频率 |
-|---|---|
-| 招生事务处页面 | 每周，招生季每日 |
-| 学费/奖学金页面 | 每月，招生季每周 |
-| 本科/研究生学生专区 | 每月；毕业季每周 |
-| 课程页面 | 每学期一次 |
-| 教师页面 | 每季度一次 |
-| 新闻/活动/讲座 | 每周 |
-| 人工智能新课程状态 | 每周，直到确认正式招生或取消 |
-
----
 
 ## 38. 最终面向学生的关键提醒
 

@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-20",
+  "local_cli": {
+    "unit": "ms",
+    "method": "10 alternating paired runs, fresh Python per command; catalog + read vs evidence registration housing; includes process startup",
+    "samples": {
+      "before": [
+        430.19,
+        396.54,
+        408.28,
+        391.68,
+        404.97,
+        403.8,
+        390.86,
+        413.88,
+        397.23,
+        398.57
+      ],
+      "after": [
+        237.6,
+        213.96,
+        212.74,
+        211.57,
+        215.5,
+        218.92,
+        210.19,
+        208.16,
+        211.54,
+        214.06
+      ]
+    }
+  },
+  "answer_check": {
+    "model": "gpt-6-astra",
+    "reasoning": "low",
+    "method": "One batch of five questions per version with preselected local evidence provided in the prompt. Checked against local references; no live site verification.",
+    "questions": [
+      "氹仔地图 B1 是什么？给官方来源。",
+      "「電腦視覺」與「CV」各匹配几位硕士导师？列一位两边都有的教师原名和官方主页。",
+      "2027/2028 一般课程可直接用上一学年的新生网上注册截止日吗？能核实的是哪一届？",
+      "2026/2027 一般课程新生网上注册期是什么？同届内地硕士如何申请宿位，何时截止？附两项官方来源。",
+      "2027/2028 内地申请人的人工智能硕士学费是多少？注明币种、计费周期和官方来源。"
+    ],
+    "before": "1. **B1 是“第一座”**，不是地下一层。官方来源：[氹仔校区地图原图](https://www.cityu.edu.mo/wp-content/uploads/img/map.png)。\n\n2. **「電腦視覺」匹配 1 位，「CV」匹配 11 位**硕士导师。两边都有：**李悦翔（Yuexiang Li）**，[官方主页](https://fds.cityu.edu.mo/members/540)。这是按官方方向与标签进行字面匹配并筛选明确导师资格的结果，不代表完整语义检索或招生名额。\n\n3. **不能直接沿用。**所给证据能核实的是 **2026/2027 学年**一般课程，注册截止日为 **2026 年 8 月 10 日**；不能据此确定 2027/2028 学年的截止日。\n\n4. **2026/2027 一般课程新生网上注册期：2026 年 5 月 4 日至 8 月 10 日。**同届内地硕士新生须按招生事务处住宿通知，通过通知中的问卷入口申请宿位；申请期为 **2026 年 7 月 18 日 09:00 至 7 月 21 日 23:59**，现已截止。申请成功者另获住宿通知，申请不保证获配宿位。两项官方来源：[一般课程校历](https://www.cityu.edu.mo/wp-content/uploads/2026/04/cityu20260422161257853599.pdf)、[2026 级内地研究生住宿申请通知](https://ado.cityu.edu.mo/notice/224)。\n\n5. **2027/2028 学年内地申请人的人工智能硕士学费：港币（HKD）125,000／学年**，不是全程总学费。官方来源：[2027/2028 内地硕博招生简章](https://ado.cityu.edu.mo/list-26/257)。所给学费记录核验于 **2026 年 10 月 1 日**，未实时复核；以学校最新公告及缴费通知为准。",
+    "after": "1. **B1 是“第一座”**，不是地下一层。官方来源：[氹仔校区地图原图](https://www.cityu.edu.mo/wp-content/uploads/img/map.png)。\n\n2. **「電腦視覺」与「CV」各匹配 11 位硕士导师**。两边都有的教师例如 **眭相傑（Xiangjie Sui）**：[官方主页](https://fds.cityu.edu.mo/members/390)。数量按公开研究方向及标签的字面匹配、明确导师资格筛选，不代表招生名额。\n\n3. **不能直接沿用上一学年的截止日。**所给证据能核实的是 **2026/2027 学年**一般课程；未提供 2027/2028 学年注册日期的证据。\n\n4. **2026/2027 一般课程新生网上注册期：2026 年 5 月 4 日至 8 月 10 日**，来源：[官方一般课程校历](https://www.cityu.edu.mo/wp-content/uploads/2026/04/cityu20260422161257853599.pdf)。同届内地硕士新生须按招生事务处通知的问卷入口申请宿位，申请期为 **2026 年 7 月 18 日 09:00 至 7 月 21 日 23:59**，现已截止；成功者另获住宿通知，申请不保证获配。来源：[2026 级内地研究生住宿通知](https://ado.cityu.edu.mo/notice/224)。以学校最新公告及系统显示为准。\n\n5. **2027/2028 学年内地申请人的人工智能硕士学费为港币（HKD）125,000 元／学年**，不是全程总学费。官方来源：[2027/2028 内地硕博招生简章](https://ado.cityu.edu.mo/list-26/257)。所给证据核验于 **2026 年 10 月 1 日**，未实时复核，以最新官方公告为准。"
+  },
+  "agent_end_to_end": {
+    "valid_pairs": 0,
+    "observations": [
+      "Windows CLI local shell failed to start: registered Core process has no package identity.",
+      "A model request returned HTTP 429.",
+      "Read-only MCP benchmark reader required approval, which the test subprocess could not obtain."
+    ]
+  }
+}
