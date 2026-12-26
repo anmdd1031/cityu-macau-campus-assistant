@@ -156,6 +156,8 @@
 
 来源：[管理团队](https://fhss.cityu.edu.mo/management-team)。
 
+<a id="course-supervisors"></a>
+
 ### 3.2 课程督导
 
 | 负责课程 | 课程督导 | 校内邮箱 |
